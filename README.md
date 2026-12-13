@@ -1,6 +1,8 @@
 # bluetooth-enviromental-sensor
 ### 4-Layer PCB Design | STM32WBA23
 
+![PCB Top](Images/PCB_TOP.png)
+
 ## Project Overview
 
 A custom-designed Bluetooth environmental monitoring device based on the STM32WBA23 microcontroller and Sensirion SHT40 temperature and humidity sensor.
@@ -10,6 +12,8 @@ The project covers the hardware development process, including component selecti
 The PCB was designed in **Altium Designer** as a four-layer board.
 
 ## Hardware Architecture
+
+![PCB Schematic](Images/PCB_SCHEMATIC.png)
 
 | Component | Description |
 |---|---|
@@ -21,6 +25,14 @@ The PCB was designed in **Altium Designer** as a four-layer board.
 | USB Type-C | USB charging connection |
 
 ## PCB Design
+
+**2D PCB Layout**
+
+![PCB 2D](Images/PCB_2D.png)
+
+**Bottom Layer — 3D View**
+
+![PCB Bottom](Images/PCB_BOTTOM.png)
 
 - 4-layer PCB stackup
 - Component placement and routing
@@ -50,7 +62,7 @@ The project has been prepared for manufacturing. Physical assembly, electrical v
 
 ## Author
 
-Yan Korzun
+Yan Korzun  
 Warsaw University of Technology
 
 **Focus:** PCB Design | Hardware Engineering | Embedded Systems
