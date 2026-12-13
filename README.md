@@ -1,7 +1,7 @@
 # bluetooth-enviromental-sensor
 ### 4-Layer PCB Design | STM32WBA23
 
-![PCB Top](Images/PCB_TOP.png)
+![PCB Top](Images/PCB_TOP.jpg)
 
 ## Project Overview
 
@@ -13,7 +13,7 @@ The PCB was designed in **Altium Designer** as a four-layer board.
 
 ## Hardware Architecture
 
-![PCB Schematic](Images/PCB_SCHEMATIC.png)
+![PCB Schematic](Images/PCB_SCHEMATIC.jng)
 
 | Component | Description |
 |---|---|
@@ -28,11 +28,11 @@ The PCB was designed in **Altium Designer** as a four-layer board.
 
 **2D PCB Layout**
 
-![PCB 2D](Images/PCB_2D.png)
+![PCB 2D](Images/PCB_2D.jng)
 
 **Bottom Layer — 3D View**
 
-![PCB Bottom](Images/PCB_BOTTOM.png)
+![PCB Bottom](Images/PCB_BOTTOM.jng)
 
 - 4-layer PCB stackup
 - Component placement and routing
