@@ -13,7 +13,7 @@ The PCB was designed in **Altium Designer** as a four-layer board.
 
 ## Hardware Architecture
 
-![PCB Schematic](Images/PCB_SCHEMATIC.jng)
+![PCB Schematic](Images/PCB_SCHEMATIC.jpg)
 
 | Component | Description |
 |---|---|
@@ -28,11 +28,11 @@ The PCB was designed in **Altium Designer** as a four-layer board.
 
 **2D PCB Layout**
 
-![PCB 2D](Images/PCB_2D.jng)
+![PCB 2D](Images/PCB_2D.jpg)
 
 **Bottom Layer — 3D View**
 
-![PCB Bottom](Images/PCB_BOTTOM.jng)
+![PCB Bottom](Images/PCB_BOTTOM.jpg)
 
 - 4-layer PCB stackup
 - Component placement and routing
