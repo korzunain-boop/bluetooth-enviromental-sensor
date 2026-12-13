@@ -1,0 +1,63 @@
+           Altium Designer Pick and Place Locations
+           C:\Users\Public\Documents\Altium\Sensor with BlueTooth\Project Outputs for Sensor with BlueTooth\Pick Place\Pick Place for Layout.txt
+
+           ========================================================================================================================
+           File Design Information:
+
+           Date:       08.12.26
+           Time:       00:50
+           Revision:   231888bf2c7fcbd3940802abb7ee869e362eab25
+           Variant:    No variations
+           Units used: mil
+
+           Designator Comment                   Layer       Footprint                         Center-X(mil) Center-Y(mil) Rotation Description
+           J1         UJ20-C-H-G-MSMT-4B-P16-TR TopLayer    SAMESKY_UJ20-C-H-G-MSMT-4B-P16-TR 4867.618      2531.496      270      "USB JACK, TYPE C, 2.0, MSMT, HOR"
+           Y2         NX1612SA_32MHz            TopLayer    NX1612SA                          6019.685      3082.677      0        ""
+           Y1         NX1610SE                  TopLayer    NX1610SE                          5988.189      2629.921      180      ""
+           R8         MCT0603MD4991DP500        TopLayer    FP-MCT0603-IPC_A                  6287.402      2822.835      180      "RES SMD 100 OHM 1% 1/8W 0603"
+           L3         "2.2 uH"                  BottomLayer FP-LQG15HH_02-IPC_B               5762.655      2862.205      180      "Multilayer type RF Inductor 3.3nH ±0.3nH 0.125? 800mA 0402 LQG15HS3N3S02D"
+           L2         3.3H                      TopLayer    FP-LQG15HH_02-IPC_B               6200.787      3157.480      90       "Multilayer type RF Inductor 3.3nH ±0.3nH 0.125? 800mA 0402  LQG15HS3N3S02D"
+           L1         "3.3 nH"                  TopLayer    FP-LQG15HH_02-IPC_B               6200.787      3267.716      90       "Multilayer type RF Inductor 3.3nH ±0.3nH 0.125? 800mA 0402 LQG15HS3N3S02D"
+           C29        100nF                     TopLayer    CAPC2013X145X48ML20T23            6330.709      3157.480      270      VJ0805Y682KXAMT
+           C13        4.7uF                     BottomLayer CAPC2013X145X48ML20T23            5909.449      3102.362      270      VJ0805Y682KXAMT
+           C27        10uF                      TopLayer    CAPC1206(3216)100_M               5728.346      2925.197      180      "CAP 22pF 500V ±10% 1206 (3216 Metric) Thickness 1mm SMD"
+           C26        4.7uF                     BottomLayer CAPC2013X145X48ML20T23            5750.000      2958.661      180      ""
+           C25        GJM1555C1H6R0CB01J        TopLayer    FP-GJM155-0_05-IPC_B              6027.559      2555.118      270      "Multi-Layer Ceramic Capacitor 6pF C0G  ±0.25pF 0402 Paper T/R"
+           C24        1.5pF                     TopLayer    CAPC1005X55X25ML05T10             6220.866      3094.488      0        GRM1555C1H1R5CA01D
+           C23        GJM1555C1H6R0CB01J        TopLayer    FP-GJM155-0_05-IPC_B              5952.756      2553.994      270      "Multi-Layer Ceramic Capacitor 6pF C0G  ±0.25pF 0402 Paper T/R"
+           C22        100nF                     TopLayer    CAPC2013X145X48ML20T23            6299.213      3019.685      180      VJ0805Y682KXAMT
+           C21        1.8pF                     TopLayer    CAPC1005X55X25LL05T10             6216.535      3212.598      180      GRM1555C1H1R8CA01D
+           C20        1.0pF                     TopLayer    CAPC1005X55X25NL05T10             6275.591      3287.402      0        GRM1555C1H1R0CA01D
+           ANT1       2450AT18A0100001E         TopLayer    FP-2450AT18A0100001E-MFG          6295.276      3488.189      0        "2450AT18A0100001E Antenna Chip 2.4GHZ Miniature"
+           R7         MCT0603MD4991DP500        TopLayer    FP-MCT0603-IPC_A                  5476.378      2775.591      0        "RES SMD 100 OHM 1% 1/8W 0603"
+           R6         MCT0603MD4991DP500        TopLayer    FP-MCT0603-IPC_A                  5476.378      2870.079      0        "RES SMD 100 OHM 1% 1/8W 0603"
+           U3         STM32WBA23CEU6            TopLayer    UFQFPN48-7X7                      6027.559      2838.583      0        "2.4 GHz Wireless Arm Cortex-M33 MCU, 64 MHz, 512 KB flash, Bluetooth BLE 6.2, Zigbee, Thread, 802.15.4, TZ"
+           U2         MAX1595EUA33+T            TopLayer    FP-U8-1-MFG                       5283.465      3173.228      90       "IC REG CHARG PUMP 3.3V 8UMAX"
+           U1         MP2665AGQB-0000-P         TopLayer    QFN-12_MP2665A_MNP                4972.441      3019.685      180      "21V 1A Single-Cell Li-Ion Battery Charger with I2C Control Power Path Management and Shipping Mode"
+           R5         MCT0603MD4991DP500        TopLayer    FP-MCT0603-IPC_A                  5476.378      2964.567      0        "RES SMD 100 OHM 1% 1/8W 0603"
+           R4         MCT0603MD4991DP500        TopLayer    FP-MCT0603-IPC_A                  5129.921      3133.858      90       "RES SMD 100 OHM 1% 1/8W 0603"
+           R3         MCT0603MD4991DP500        BottomLayer FP-MCT0603-IPC_A                  4976.378      3023.622      180      "RES SMD 100 OHM 1% 1/8W 0603"
+           R2         RMC16K512FTP              TopLayer    FP-MCT0603-IPC_A                  5115.330      2476.378      0        "RES SMD 100 OHM 1% 1/8W 0603"
+           R1         RMC16K512FTP              TopLayer    FP-MCT0603-IPC_A                  5115.330      2570.866      0        "RES SMD 100 OHM 1% 1/8W 0603"
+           J2         TSW-105-05-G-S            TopLayer    SMTC-TSW-105-05-X-S               6354.331      2511.811      270      "0.025" SQ Post Header, Through-hole, Vertical, -55 to 125 degC, 2.54 mm Pitch, 5-Pin, Male, RoHS"
+           J3         SM03B-SRSS-TB(LF)(SN)     TopLayer    JST-SM03B-SRSS-TB_V               4956.693      3288.878      180      "Male Header, Pitch 1 mm, 1 x 3 Position, Height 2.9 mm, -25 to 85 degC, RoHS, Tape and Reel"
+           B1         SHT40-CD1B-R3             TopLayer    SHT4X                             5456.693      2287.402      0        "Digital Relative Humidity Temperature Sensor, ?±1.8 / max 3.5 %RH, ?±0.2 ?°C, Ultra-Low-Power, with filtermembrane"
+           C19        100nF                     TopLayer    CAPC2013X145X48ML20T23            5566.929      2303.150      90       VJ0805Y682KXAMT
+           C18        470nF                     TopLayer    CAPC2013X145X48ML20T23            6118.110      3150.590      270      VJ0805Y682KXAMT
+           C17        100nF                     BottomLayer CAPC2013X145X48ML20T23            6118.110      3150.590      270      VJ0805Y682KXAMT
+           C16        100nF                     BottomLayer CAPC2013X145X48ML20T23            6011.811      3137.795      270      VJ0805Y682KXAMT
+           C15        1uF                       TopLayer    CAPC2013X145X48ML20T23            5728.346      2822.835      180      ""
+           C14        100nF                     TopLayer    CAPC2013X145X48ML20T23            5728.346      2748.032      180      VJ0805Y682KXAMT
+           C12        100nF                     TopLayer    CAPC2013X145X48ML20T23            6299.213      2917.323      180      VJ0805Y682KXAMT
+           C11        100nF                     TopLayer    CAPC2013X145X48ML20T23            5909.449      3102.362      270      VJ0805Y682KXAMT
+           C10        100nF                     TopLayer    CAPC2013X145X48ML20T23            6129.921      2585.630      90       VJ0805Y682KXAMT
+           C9         100nF                     BottomLayer CAPC2013X145X48ML20T23            5740.158      2748.032      0        100nf
+           C8         10uF                      TopLayer    CAPC1206(3216)100_M               5744.095      3110.236      270      "CAP 22pF 500V ±10% 1206 (3216 Metric) Thickness 1mm SMD"
+           C7         2.2uF                     TopLayer    CAPC2013X145X48ML20T23            5177.165      3334.646      270      ""
+           C6         100nF                     TopLayer    CAPC2013X145X48ML20T23            4803.150      3051.181      90       VJ0805Y682KXAMT
+           C5         470nF                     TopLayer    CAPC2013X145X48ML20T23            5314.961      3358.268      0        0805
+           C4         2.2uF                     TopLayer    CAPC2013X145X48ML20T23            5283.465      2917.323      270      ""
+           C3         10uF                      TopLayer    CAPC1206(3216)100_M               5157.480      2881.890      270      "CAP 22pF 500V ±10% 1206 (3216 Metric) Thickness 1mm SMD"
+           C2         4.7uF                     TopLayer    CAPC2013X145X48ML20T23            5118.110      2692.913      180      ""
+           C1         47uF                      TopLayer    CAPC1206(3216)100_M               4830.709      2866.142      0        "CAP 22pF 500V ±10% 1206 (3216 Metric) Thickness 1mm SMD"
+
