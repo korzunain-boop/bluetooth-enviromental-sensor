@@ -1,68 +1,60 @@
-# bluetooth-enviromental-sensor
-### 4-Layer PCB Design | STM32WBA23
+# Sensor with BlueTooth
 
-![PCB Top](Images/PCB_TOP.jpg)
+This repository contains my Altium Designer project for a Bluetooth environmental sensor.
 
-## Project Overview
+## PCB previews
 
-A custom-designed Bluetooth environmental monitoring device based on the STM32WBA23 microcontroller and Sensirion SHT40 temperature and humidity sensor.
+### 3D top view
+![PCB 3D top view](Images/PCB_TOP.jpg)
 
-The project covers the hardware development process, including component selection, schematic design, PCB layout, power management, RF design considerations, and preparation of manufacturing documentation.
+### 2D PCB layout
+![PCB 2D layout](Images/PCB_2D.jpg)
 
-The PCB was designed in **Altium Designer** as a four-layer board.
+### 3D bottom view
+![PCB 3D bottom view](Images/PCB_BOTTOM.jpg)
 
-## Hardware Architecture
+### Schematic
+![Circuit schematic](Images/PCB_SCHEMATIC.jpg)
 
-![PCB Schematic](Images/PCB_SCHEMATIC.jpg)
+## Main components
 
-| Component | Description |
-|---|---|
-| STM32WBA23CEU6 | Main microcontroller with Bluetooth Low Energy |
-| Sensirion SHT40 | Temperature and relative humidity sensor |
-| MP2665 | Single-cell Li-Ion battery charger with power-path management |
-| MAX1595 | 3.3 V voltage regulator |
-| 2.4 GHz chip antenna | Wireless communication |
-| USB Type-C | USB charging connection |
+- STM32WBA23CEU6 microcontroller
+- Sensirion SHT40 temperature and humidity sensor
+- MP2665 battery charger
+- MAX1595 power supply IC
+- USB Type-C connector
+- 2.4 GHz chip antenna with an RF matching network
 
-## PCB Design
+## PCB design
 
-**2D PCB Layout**
-
-![PCB 2D](Images/PCB_2D.jpg)
-
-**Bottom Layer — 3D View**
-
-![PCB Bottom](Images/PCB_BOTTOM.jpg)
-
-- 4-layer PCB stackup
+- 4-layer PCB
+- Schematic and PCB layout created in Altium Designer
 - Component placement and routing
-- Dedicated internal GND plane
-- Power distribution and decoupling
-- RF antenna interface and matching network
+- Power supply circuitry
+- RF antenna connection and matching network
 
-## Manufacturing Documentation
+## Project files
 
-The project includes:
+- `Sensor with BlueTooth.PrjPcb` — Altium project
+- `Sheet.SchDoc` — schematic
+- `Layout.PcbDoc` — PCB layout
+- `PcbLibrary.PcbLib` — PCB component library
+- `SchLIbrary.SchLib` — schematic component library
+- `OutJob.OutJob` — output job configuration
 
-- Schematic PDF
-- PCB layout
-- 3D PCB models (Top and Bottom)
+## Manufacturing documentation
+
+The repository includes:
+
+- Gerber X2 files
 - Bill of Materials (BOM)
-- Pick and Place files
+- Pick-and-Place file
 - Assembly Drawing
 - Fabrication Drawing
-- Gerber X2 manufacturing files
-- NC Drill files
+- Design Rule Check report
 
-## Project Status
+The latest included DRC report shows 0 warnings and 0 rule violations.
 
-Hardware design and PCB layout completed.
+## Project status
 
-The project has been prepared for manufacturing. Physical assembly, electrical validation, and wireless performance testing remain separate verification stages.
-
-## Author
-
-Yan Korzun  
-Warsaw University of Technology
-
-**Focus:** PCB Design | Hardware Engineering | Embedded Systems
+PCB design and manufacturing documentation are prepared. The repository does not include results from physical board fabrication or hardware testing.
