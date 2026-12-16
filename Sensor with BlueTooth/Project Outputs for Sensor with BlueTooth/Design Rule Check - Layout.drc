@@ -1,0 +1,126 @@
+Protel Design System Design Rule Check
+PCB File : C:\Users\Public\Documents\Altium\Sensor with BlueTooth\Layout.PcbDoc
+Date     : 15.12.2026
+Time     : 22:54:45
+
+Processing Rule : Clearance Constraint (Gap=5mil) (InNet('NetANT1_1')),(InNet('GND'))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=9.5mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=10mil) (IsBoardCutoutRegion),(IsPad AND InComponent('J1'))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=10mil) (IsTrack),(IsPad AND InComponent('J2'))
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=Yes) (InComponent('J1') AND IsPad),(IsBoardCutoutRegion AND InComponent('J1'))
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=4.186mil) (Max=10mil) (Preferred=10mil) (InNet('NetANT1_1') AND WithinRoom('Antena50Ohm'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=6mil) (Max=16mil) (Preferred=16mil) (InNet('Vdd'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=14mil) (Max=32mil) (Preferred=32mil) (InNet('Vreg'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=6mil) (Max=31.496mil) (Preferred=10mil) (InNet('GND'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=6mil) (Max=20mil) (Preferred=10mil) (All)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=8mil) (Max=32mil) (Preferred=32mil) (InNet('Vbus'))
+Rule Violations :0
+
+Processing Rule : Routing Topology Rule(Topology=Shortest) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Minimum Annular Ring (Minimum=4.5mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=8mil) (Max=100mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=8mil) (IsPad and InComponent('C20')),(IsPad and InComponent('C20'))
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=8mil) (IsPad and InComponent('C21')),(IsPad and InComponent('C21'))
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=8mil) (IsPad and InComponent('C25')),(IsPad and InComponent('C25'))
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=8mil) (IsPad and InComponent('C23')),(IsPad and InComponent('C23'))
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=8mil) (IsPad and InComponent('L2')),(IsPad and InComponent('L2'))
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=7.5mil) (IsPad and InComponent('Y2')),(IsPad and InComponent('Y2'))
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=8mil) (IsPad and InComponent('C24')),(IsPad and InComponent('C24'))
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=8mil) (IsPad and InComponent('L1')),(IsPad and InComponent('L1'))
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=8mil) (IsPad and InComponent('L3')),(IsPad and InComponent('L3'))
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=9mil) (IsPad AND InComponent('U1')),(IsRegion AND InComponent('U1'))
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=9mil) (IsPad AND InComponent('U2')),(IsPad AND InComponent('U2'))
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=8mil) (IsPad AND InComponent('U3')),(IsPad AND InComponent('U3'))
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=9mil) (IsPad AND InComponent('U1')),(IsPad AND InComponent('U1'))
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=9mil) (IsPad and InComponent('Y1')),(IsTrack and OnLayer('Top Overlay'))
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=10mil) (IsPad),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mil) (All)
+Rule Violations :0
+
+Processing Rule : Room Antena50Ohm (Bounding Region = (6192.913mil, 3296.4mil, 6224.409mil, 3480.315mil) (False)
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)
+Rule Violations :0
+
+
+Violations Detected : 0
+Waived Violations : 0
+Time Elapsed        : 00:00:00
